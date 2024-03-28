@@ -24,7 +24,9 @@ keep in mind that the store needs to be compelling shows most of the books espec
 
 # Actors/ Roles
  deliveryMan: delivers the physical books.
+
  HR: helps customers if they face a problem.
+
  customers: individuals looking to buy a book.
 
 # Assumptions
