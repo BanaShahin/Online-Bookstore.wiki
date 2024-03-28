@@ -10,5 +10,11 @@ keep in mind that the store needs to be compelling shows most of the books espec
 1. the website shall have separate areas for purchasing books and reading them 
 1. the website shall provide the pricing of the books 
 1. the website shall have an account for each customer who wants to keep a digital library
-  
+
+# Quality Attributes  
+1. the website should have a simple design that would help sooth the customer's mind.
+2. the website shall have easy navigation and search features for the books in both the store and virtual library.
+3. the website shall be secure of any data leaks or hacks on the user's account.
+4. The website shall ensure accessibility features for users with disabilities, such as audio books.
+
 
