@@ -17,4 +17,16 @@ keep in mind that the store needs to be compelling shows most of the books espec
 3. the website shall be secure of any data leaks or hacks on the user's account.
 4. The website shall ensure accessibility features for users with disabilities, such as audio books.
 
+# Constraints
+1. keep in mind the ideologies and traditions of the country 
+2. compatible on all devices 
+3. books should be around the same price as buying from a normal store
 
+# Actors/ Roles
+deliveryMan: delivers the physical books
+HR: helps customers if they face a problem 
+customers: individuals looking to buy a book
+
+# Assumptions
+1. The target audience includes potential clients interested in reading, and students looking for books to help with their studies 
+1. users are familiar with online shopping 
