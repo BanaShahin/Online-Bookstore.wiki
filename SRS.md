@@ -23,7 +23,6 @@ keep in mind that the store needs to be compelling shows most of the books espec
 3. books should be around the same price as buying from a normal store
 
 # Actors/ Roles
- deliveryMan: delivers the physical books.
 
  HR: helps customers if they face a problem.
 
