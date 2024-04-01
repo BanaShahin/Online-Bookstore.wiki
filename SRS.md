@@ -31,3 +31,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 # Assumptions
 1. The target audience includes potential clients interested in reading, and students looking for books to help with their studies 
 1. users are familiar with online shopping 
+
+# Context
+
+# useCase
