@@ -3,9 +3,10 @@
 1. [Functional requirements](#Functional-requirements)
 1. [Quality Attributes](#Quality-Attributes)
 1. [Constraints](#Constraints)
-1. 
-1. 
-1. 
+1. [Actors/Roles](#Actors/Roles)
+1. [Assumptions](Assumptions)
+1. [Context diagram](#Context-Diagram)
+1. [useCase diagram](#useCase-Diagram)
 # Introduction
 ***
 We all love reading. However having physical books can be challenging for some people, be it from knowing a trusted vendor who sells the needed books or the space required to store these books, but some people also like keeping physical books with them as well.
@@ -30,7 +31,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 2. compatible on all devices 
 3. books should be around the same price as buying from a normal store
 
-# Actors/ Roles
+# Actors/Roles
 
  HR: helps customers if they face a problem.
 
@@ -40,7 +41,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 1. The target audience includes potential clients interested in reading, and students looking for books to help with their studies 
 1. users are familiar with online shopping 
 
-# Context
+# Context Diagram
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/contextdiagram.png)
-# useCase
+# useCase Diagram
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/w.png)
