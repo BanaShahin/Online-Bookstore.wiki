@@ -51,6 +51,3 @@ keep in mind that the store needs to be compelling shows most of the books espec
 # Context Diagram
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/contextdiagram.png)
-# useCase Diagram
-
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/w.png)
