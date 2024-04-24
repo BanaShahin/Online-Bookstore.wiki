@@ -1,8 +1,36 @@
 # Table of content
 
-1. [Conceptual Model](#Conceptual-Model)
-1. []()
-1. []()
+1. [DATA](#DATA)
+* [Data Model](#Data-Model)
+* [ERD](#ERD)
+1. [UI](#UI)
+* [Wireframe](#Wireframe)
+* [Mock-up](#mock-up)
+
+1. [Architectural](#Architectural)
+* 
+
+***
+# DATA
+
+## Data Model
+
+## ERD
+***
+
+# UI
+
+## Wireframe
+
+## Mock-up
 
 
-# Conceptual Model
+***
+
+# Architectural
+
+## Activity
+## class
+## sequence
+
+***
