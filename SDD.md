@@ -38,9 +38,14 @@
 
 # Introduction
    ### Purpose
- This software design document describes the architecture and system design of an online book store
+ This software design document describes the architecture and system design of an online book store where it will be easier to search, purchase, and read books 
    ### Scope
- the goal of the software 
+ the goal of the software is: 
+   * give the user a clean looking shop
+   * easy to use and navigate
+   * considerate of the user eyes' health
+   * able to find the required books accurately
+   
 
 ***
 
