@@ -1,68 +1,69 @@
 # Table of content
 
-1. Introduction
+1. [Introduction](#Introduction)
+   * [Purpose](#Purpose)
+   * [Scope](#Scope)
 
-   * Purpose
+***
 
-   * Scope
+2. [System Architecture](#System-Architecture)
+   * [Overview](#Overview)
+   * [Components](#Components)
+   * [Interactions](#Interactions)
 
-2. System Architecture
-   * Overview
-   * Components
-   * Interactions
+***
+3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 
-3. Design Patterns and Principles
+   * [Design Patterns](#Design-Patterns) 
+   * [Principles](#Principles)
 
-   * Design Patterns 
-   * Principles
+***
+4. [Data Design](#Data-Design)
+   * [Database Schema](#Database-Schema)
+   * [Data Flow Diagrams](#Data-Flow-Diagrams)
 
-4. Data Design
+***
+5. [User Interface Design](#User-Interface-Design)
+   * [Wireframes](#Wireframes)
+   * [Navigation](#Navigation)
+   * [UI Components](#UI-Components)
 
-   * Database Schema
-   * Data Flow Diagrams
-
-5. User Interface Design
-   
-   * Wireframes
-   * Navigation
-   * UI Components
-
-6. Dependencies
+6. [Dependencies]
   
-   * External Libraries
-   * Services
+   * [External Libraries](#External-Libraries)
+   * [Services](#Services)
 
 
 ***
 
 # Introduction
-   ## Purpose
-   ##Scope
+   ### Purpose
+   ### Scope
 
 ***
 
 # System Architecture
-   ## Overview
-   ## Components
-   ## Interactions
+   ### Overview
+   ### Components
+   ### Interactions
 
 ***
 # Design Patterns and Principles
-   ## Design Patterns 
-   ## Principles
+   ### Design Patterns 
+   ### Principles
 
 ***
 # Data Design
-   ## Database Schema
-   ## Data Flow Diagrams
+   ### Database Schema
+   ### Data Flow Diagrams
 
 ***
 # User Interface Design
-   ## Wireframes
-   ## Navigation
-   ## UI Components
+   ### Wireframes
+   ### Navigation
+   ### UI Components
 
 ***
 # Dependencies
-   ## External Libraries
-   ## Services
+   ### External Libraries
+   ### Services
