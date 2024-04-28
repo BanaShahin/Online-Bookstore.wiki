@@ -1,45 +1,68 @@
 # Table of content
 
-1. [DATA](#DATA)
-* [Data Model](#Data-Model)
-* [ERD](#ERD)
-2. [UI](#UI)
-* [Wireframe](#Wireframe)
-* [Mock-up](#mock-up)
+1. Introduction
 
-3. [Architectural](#Architectural)
-* [Activity](#Activity)
-* [class Diagram](#class-Diagram)
-* [sequence Diagram](#sequence-Diagram)
+   * Purpose
+
+   * Scope
+
+2. System Architecture
+   * Overview
+   * Components
+   * Interactions
+
+3. Design Patterns and Principles
+
+   * Design Patterns 
+   * Principles
+
+4. Data Design
+
+   * Database Schema
+   * Data Flow Diagrams
+
+5. User Interface Design
+   
+   * Wireframes
+   * Navigation
+   * UI Components
+
+6. Dependencies
+  
+   * External Libraries
+   * Services
+
 
 ***
-# DATA
 
-## Data Model
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Data%20model.drawio.png)
-
-## ERD
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/conceptual%20model.drawio%20(1).png)
+# Introduction
+   ## Purpose
+   ##Scope
 
 ***
 
-# UI
-
-## Wireframe
-
-## Mock-up
-
+# System Architecture
+   ## Overview
+   ## Components
+   ## Interactions
 
 ***
+# Design Patterns and Principles
+   ## Design Patterns 
+   ## Principles
 
-# Architectural
-
-## Activity
-
-
-## class Diagram
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Classdiagram.drawio.png)
-
-## sequence diagram
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Untitled%20Diagram.drawio.png)
 ***
+# Data Design
+   ## Database Schema
+   ## Data Flow Diagrams
+
+***
+# User Interface Design
+   ## Wireframes
+   ## Navigation
+   ## UI Components
+
+***
+# Dependencies
+   ## External Libraries
+   ## Services
