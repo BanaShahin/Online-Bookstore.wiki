@@ -38,7 +38,9 @@
 
 # Introduction
    ### Purpose
+ This software design document describes the architecture and system design of an online book store
    ### Scope
+ the goal of the software 
 
 ***
 
