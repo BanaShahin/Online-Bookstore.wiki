@@ -28,7 +28,7 @@
    * [Navigation](#Navigation)
    * [UI Components](#UI-Components)
 
-6. [Dependencies]
+6. [Dependencies](#Dependencies)
   
    * [External Libraries](#External-Libraries)
    * [Services](#Services)
@@ -55,8 +55,11 @@
 
 # System Architecture
    ### Overview
+
    ### Components
+
    ### Interactions
+      (sequence diagram)
 
 ***
 # Design Patterns and Principles
@@ -66,6 +69,7 @@
 ***
 # Data Design
    ### Database Schema
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Data%20model.drawio.png)
    ### Data Flow Diagrams
 
 ***
