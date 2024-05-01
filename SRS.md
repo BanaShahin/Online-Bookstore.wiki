@@ -1,4 +1,4 @@
-# Table of content
+1. # Table of content
 1. [Introduction](#Introduction)
 1. [Actors/Roles](#Actors/Roles)
 1. [Context diagram](#Context-Diagram)
@@ -31,9 +31,9 @@ keep in mind that the store needs to be compelling shows most of the books espec
 # Functional requirements
 1. the user shall register to the website.
 2. the user shall login to the website
-2.1 the user shall enter a valid username.
-2.2 the user shall enter a valid password
-2.2.1 the password shall contain at least 8 chars , lowercase letter , uppercase letter , and special char
+2.1 the user shall enter a valid username.``
+2.2 the user shall enter a valid password``
+2.2.1 the password shall contain at least 8 chars , lowercase letter , uppercase letter , and special char``
 3. the system shall display home page for the website
 4. the system shall a search bar for search books , authors .
 5. the system shall display a categories for books.
