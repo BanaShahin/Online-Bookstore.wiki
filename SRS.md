@@ -30,23 +30,23 @@ keep in mind that the store needs to be compelling shows most of the books espec
 
 # Functional requirements
 1. the user shall register to the website.
-2. the user shall login to the website.
-2.1 the user shall enter a valid username.
-2.2 the user shall enter a valid password.
-2.2.1 the password shall contain at least 8 chars , lowercase letter , uppercase letter , and special char``
-3. the system shall display home page for the website
-4. the system shall a search bar for search books , authors .
-5. the system shall display a categories for books.
-6. the system shall display all books belong to this category.
-7. the system shall display an option for add books.
-8. the system shall display the cart page for the customer.
-9. the system shall display checkout process for the order ( price , amount ).
-10. the user shall enter the delivery location to checkout order .
+1. the user shall login to the website.
+1. 1. the user shall enter a valid username.
+1. 1.  the user shall enter a valid password.
+1. 1.  the password shall contain at least 8 chars , lowercase letter , uppercase letter , and special char``
+1. 1.  the system shall display home page for the website
+1. the system shall a search bar for search books , authors .
+1. the system shall display a categories for books.
+1. the system shall display all books belong to this category.
+1. the system shall display an option for add books.
+1. the system shall display the cart page for the customer.
+1. the system shall display checkout process for the order ( price , amount ).
+1. the user shall enter the delivery location to checkout order .
 
-11. the admin shall log in to the website.
-12. the admin shall validation or nonvalidating user account.
-13. the admin shall update , delete , add books in website.
-14. the admin shall be able to view and manage orders. 
+1. the admin shall log in to the website.
+1. the admin shall validation or nonvalidating user account.
+1. the admin shall update , delete , add books in website.
+1. the admin shall be able to view and manage orders. 
 
  
 
