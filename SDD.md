@@ -55,7 +55,7 @@
 
 # System Architecture
    ### Overview
-# a store that looks good with easy navigations and functionality with security system that makes sure no personal data belonging to the users is leaked. while also providing a virtual library that stores all the books purchased by the user.  
+ A store that looks good with easy navigations and functionality with security system that makes sure no personal data belonging to the users is leaked. while also providing a virtual library that stores all the books purchased by the user.  
    ### Components
 * UI/UX 
 * security measures
