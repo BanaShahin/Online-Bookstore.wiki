@@ -33,7 +33,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 1. the user shall login to the website.
 1. 1. the user shall enter a valid username.
 1. 1.  the user shall enter a valid password.
-1. the system shall a search bar for search books , authors .
+1. the system shall display a search bar for search books , authors .
 1. the system shall display a categories for books.
 1. the system shall display all books belong to this category.
 1. the system shall display an option for add books.
