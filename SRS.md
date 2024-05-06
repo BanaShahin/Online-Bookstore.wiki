@@ -26,7 +26,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 
 # useCase Diagram
 
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/w.png)
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/usecase%20diagram(bookstore).png)
 
 # Functional requirements
 1. the user shall register to the website.
