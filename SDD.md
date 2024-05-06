@@ -78,7 +78,9 @@
 ***
 # User Interface Design
    ### Wireframes
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/tmp_def996b8-de04-4158-8457-928d64862f21.png)
    ### Navigation
+
    ### UI Components
 
 ***
