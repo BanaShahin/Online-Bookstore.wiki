@@ -38,17 +38,11 @@
 
 # Introduction
    ### Purpose
-   * give the user a clean looking shop
-   * easy to use and navigate
-   * available everywhere all the time 
+  this software design document will describe the architecture, designs, interfaces and APIs used in this online bookstore 
 
    ### Scope
-   * provide a user private library
-   * provide a public library
-   * History mechanism to track purchase 
-   * provide most books from every genre 
-   * accurate search mechanism 
-
+ our goal is to provide a media where people can buy books either digital stored on a personal library provided in our store, or physical in which they could get it delivered to them. 
+ The shop would make it easier for the user to find and read the desired books wherever and whenever they want on their phone or any other electronic device linked to the internet while also being comfortable with the colors and design of the website.
    
 
 ***
