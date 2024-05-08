@@ -66,6 +66,7 @@
 ***
 # Design Patterns and Principles
    ### Design Patterns 
+Observer
 
    ### Principles
 
