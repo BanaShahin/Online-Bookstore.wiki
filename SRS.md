@@ -1,4 +1,4 @@
-1. # Table of content
+ # Table of content
 1. [Introduction](#Introduction)
 1. [Actors/Roles](#Actors/Roles)
 1. [Context diagram](#Context-Diagram)
