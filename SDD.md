@@ -66,8 +66,8 @@
 ***
 # Design Patterns and Principles
    ### Design Patterns 
-Observer
-MVC
+ Observer
+ MVC
    ### Principles
 
 ***
