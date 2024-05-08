@@ -60,7 +60,7 @@
 * checkout 
 
    ### Interactions
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Sequence%20diagram2.1.drawio.png)
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Sequence%20diagram2.drawio.png)
       
 
 ***
