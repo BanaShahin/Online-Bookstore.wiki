@@ -66,30 +66,32 @@
 ***
 # Design Patterns and Principles
    ### Design Patterns 
-1. Observer
+*  Observer
 
-1.  MVC
+*  MVC
 
-1. Microservices Architecture
+*  Microservices Architecture
 
-1. Repository Pattern
+*  Repository Pattern
 
-   ### Principles
-1. Modularity
 
-1. Single Responsibility Principle
+  ### Principles
 
-1. Scalability
+*  Modularity
 
-1. Reusability
+*  Single Responsibility Principle
 
-1. Security
+*  Scalability
 
-1. Performance Efficiency
+*  Reusability
 
-1. User-Centered Design
+*  Security
 
-1. Maintainability
+*  Performance Efficiency
+
+*  User-Centered Design
+
+*  Maintainability
 
 ***
 # Data Design
