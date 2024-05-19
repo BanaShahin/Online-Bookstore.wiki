@@ -67,6 +67,7 @@
 # Design Patterns and Principles
    ### Design Patterns 
  Observer
+
  MVC
    ### Principles
 
@@ -75,7 +76,7 @@
    ### Database Schema
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Data%20model.drawio.png)
    ### Data Flow Diagrams
-
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/UntitledDataflow%20Figma.png)
 ***
 # User Interface Design
    ### Wireframes
