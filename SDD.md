@@ -136,6 +136,6 @@ DFD Description
 <li>Bootstrap or Materialize CSS: For responsive and mobile-first design, ensuring the site looks great on all devices.</li></ul
 
 <li>Backend Frameworks:</li>
-<ul><li>Django or Flask (Python): These frameworks provide robust tools for building web applications, handling user authentication, and managing databases.</li></ul>
+<ul><li>Django or Flask (Python):  robust tools for building web applications, handling user authentication, and managing databases.</li></ul>
 </ol>
    ### Services
