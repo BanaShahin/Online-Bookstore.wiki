@@ -75,6 +75,21 @@
 1. Repository Pattern
 
    ### Principles
+1. Modularity
+
+1. Single Responsibility Principle
+
+1. Scalability
+
+1. Reusability
+
+1. Security
+
+1. Performance Efficiency
+
+1. User-Centered Design
+
+1. Maintainability
 
 ***
 # Data Design
