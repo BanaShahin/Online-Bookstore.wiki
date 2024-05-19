@@ -30,8 +30,26 @@ keep in mind that the store needs to be compelling shows most of the books espec
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/usecase%20diagram(bookstore).png)
 
- ## * description
+ ## useCase specification
 
+|Use Case Specification: Place Order|
+|---
+|Use Case ID:4|
+|---
+|Description: 
+This use case describes the process a customer follows to place an order for selected books in the online bookstore.|
+|---
+|Actor(s):<ul><li>Customer</li></ul>|
+|---
+|Preconditions:
+The customer must be logged into the system.
+The customer has selected one or more books to purchase.|
+|---
+|Main Flow:<ol><li>Customer selects books from the available list and adds them to the cart.</li><li>Customer reviews the cart and proceeds to checkout.</li><li>The system displays the checkout page with the list of selected books and the total price.</li><li>Customer provides or confirms the shipping address and selects the preferred shipping method.</li><li>Customer chooses a payment method and provides the necessary payment details.</li><li>The system processes the payment through the selected payment gateway.</li><li>Upon successful payment, the system creates the order and assigns it a unique order ID.</li><li>The system sends an order confirmation email to the customer's registered email address.</li><li>The system updates the inventory to reflect the ordered quantities.</li><li>The system displays an order confirmation page to the customer with the order details.</li></ol>|
+|---
+|Postconditions:<ul><li>An order is successfully placed.</li><li>The order confirmation is sent to the customer.
+</li><li>The order details are recorded in the system for processing.</li></ul>|
+|---
 # Functional requirements
 1. the user shall register to the website.
 1. the user shall login to the website.
