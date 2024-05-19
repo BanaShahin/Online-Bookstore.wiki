@@ -139,3 +139,64 @@ DFD Description
 <ul><li>Django or Flask (Python):  robust tools for building web applications, handling user authentication, and managing databases.</li></ul>
 </ol>
    ### Services
+<ol>
+<li>Content delivery API</li>
+
+<ul><li>Example: Amazon S3 (Simple Storage Service)</li>
+<ul>
+<li>secure storage and distribution of digital content, such as e-books.</li>
+
+<li>Allows customers to access and download purchased digital products from their private library.</li>
+
+<li>Ensures the integrity and availability of digital content while protecting against unauthorized access.</li>
+</ul></ul>
+
+<li>Book Metadata API:
+<ul><li>Example: Google Books API</li>
+<ul><li>Provides comprehensive book information such as titles, authors, descriptions, and cover images.</li>
+<li>Enhances the browsing experience and search functionality on the website by enriching the product catalog with accurate and up-to-date book data.
+</li></ul>
+</ul>
+</li>
+
+<li>User Authentication API:
+<ul><li>Example: Auth0</li>
+<ul>
+<li>Enables secure user authentication and authorization.</li>
+<li>Allows customers to create accounts, log in securely, and manage their profiles.</li>
+<li>Protects sensitive user information and ensures that only authorized users can access certain features or content.</li>
+</ul>
+</ul>
+</li>
+
+<li>Inventory Management API:
+<ul><li>Example: Shopify API</li>
+<ul>
+<li>Helps manage book inventory in real-time, tracking stock levels, and availability.</li>
+<li>Streamlines order fulfillment processes and minimizes the risk of overselling or stockouts.</li>
+<li>Synchronizes inventory data with external systems to maintain accurate stock information across multiple channels.
+</li>
+</ul>
+</ul>
+</li>
+
+<li>Payment Gateway API:
+<ul><li>Example: Stripe API</li>
+<ul>
+<li>Enables secure online transactions, allowing customers to purchase books and other products.</li>
+<li>Processes payments securely and efficiently, supporting various payment methods.</li>
+<li>Provides a seamless checkout experience for customers, enhancing conversion rates and revenue.</li>
+</ul>
+</ul>
+</li>
+
+<li>Recommendation Engine API:
+<ul><li>Example: Amazon Personalize</li>
+<ul>
+<li>Analyzes customer preferences and behavior to provide personalized book recommendations.</li>
+<li>Enhances product discovery, increases cross-selling opportunities, and improves customer engagement and satisfaction.</li>
+<li>Helps customers discover new books based on their interests and browsing history.</li>
+</ul>
+</ul>
+</li>
+</ol>
