@@ -99,6 +99,10 @@ online book store features help you to find big collection of books.
 1. enter your required information.
 1. press sign up
 
+<hr><br>
+
+# how to login:
+![Screenshot 2024-05-20 133720](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/6ba50a14-4a2e-48db-9d47-4b12c930363a) ![Screenshot 2024-05-20 133743](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/1bcb6560-a420-469c-bb6e-ecea59d89a2e)
 
 # Data Input and Output
 
