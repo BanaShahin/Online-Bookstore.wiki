@@ -78,6 +78,9 @@ This guide is intended for all users of the Online Book Store , new user. No pri
 
 # User Interface Overview
 ### Description of the main interface elements
+![Screenshot 2024-05-20 133750](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/2822bcb3-0345-48c9-ad01-498655d4e335)
+![Screenshot 2024-05-20 133757](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/3bbdcc86-d2ec-4c33-b66d-4350c3aa2e52)
+![Screenshot 2024-05-20 133803](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/62c158e8-0040-4265-bb89-1eff00a86a91)
 
 
 # Features and Functionality
