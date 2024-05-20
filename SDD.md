@@ -137,9 +137,16 @@
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/tmp_def996b8-de04-4158-8457-928d64862f21.png)
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/tmp_e9cc6065-1bf7-4bc0-b300-4cc8a989b9cd.png)
-   ### Navigation
-
+   
    ### UI Components
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133720.png)
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133734%20(1).png)
+
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133743.png)
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133750.png)
+
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133757.png)
+
 
 ***
 # Dependencies
