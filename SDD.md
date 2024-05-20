@@ -4,24 +4,20 @@
    * [Purpose](#Purpose)
    * [Scope](#Scope)
 
-***
-
 2. [System Architecture](#System-Architecture)
    * [Overview](#Overview)
    * [Components](#Components)
    * [Interactions](#Interactions)
 
-***
+
 3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 
    * [Design Patterns](#Design-Patterns) 
    * [Principles](#Principles)
 
-***
 4. [Data Design](#Data-Design)
    * [Database Schema](#Database-Schema)
 
-***
 5. [User Interface Design](#User-Interface-Design)
    * [Wireframes](#Wireframes)
    * [Navigation](#Navigation)
