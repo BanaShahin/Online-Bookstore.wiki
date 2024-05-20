@@ -44,12 +44,15 @@
 
 # System Architecture
    ### Overview
- A store that looks good with easy navigations and functionality with security system that makes sure no personal data belonging to the users is leaked. while also providing a virtual library that stores all the books purchased by the user.  
+
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/component%20Diagram(1).png)
+
    ### Components
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/bookstore%20classdiagram.png)
 
    ### Interactions
+
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Sequence%20diagram2.drawio.png)
       
 
