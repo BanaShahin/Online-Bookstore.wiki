@@ -90,12 +90,12 @@
 
 # Glossary
 
-API: Application Programming Interface.
+**API:** Application Programming Interface.
 
-E-book: Electronic Book.
+**E-book:** Electronic Book.
 
-Cart: A feature to hold selected items before purchase.
+**Cart:** A feature to hold selected items before purchase.
 
-Checkout: The process of finalizing a purchase.
+**Checkout:** The process of finalizing a purchase.
 
-Authentication: The process of verifying a user's identity.
+**Authentication:** The process of verifying a user's identity.
