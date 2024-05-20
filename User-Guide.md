@@ -109,7 +109,7 @@ online book store features help you to find big collection of books.
 1. press login button
 <hr><br>
 # how to choose a book from a category?
-![Screenshot 2024-05-20 133750](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/77882896-7ada-40a5-9e76-1d6fdbb6a421) ![Screenshot 2024-05-20 133757](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/a0dc45a7-8584-4224-9c5a-d2a211bb4886)
+
 1. click on your favorite category.
 1. choose the books you need it.
 1. add books to the cart.
