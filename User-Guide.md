@@ -126,14 +126,15 @@ online book store features help you to find big collection of books.
 1. click on the checkout button
 # Data Input and Output
 * Data Input: Input your email and password in the login page / input the name and email and password in the signup page
-* App Crashing Solution: update the app to the latest version or reopen the app again.
+
 # Troubleshooting and FAQs
   * ## Issues and Solutions
 
 * **Issues:** Unable to login.
 
     * **Solution:** Ensure Correct username and password, or reset the password.
-
+* **Issues:** App Crashing 
+    * **Solution:** Update the app to the latest version or reopen the app again.
 * **Issues:** Book not added to cart.
 
     * **Solution:** Refresh the page and try again.
