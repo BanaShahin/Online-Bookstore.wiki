@@ -46,13 +46,8 @@
    ### Overview
  A store that looks good with easy navigations and functionality with security system that makes sure no personal data belonging to the users is leaked. while also providing a virtual library that stores all the books purchased by the user.  
    ### Components
-* UI/UX 
-* security measures
-* Product catalog
-* filtering operations
-* library management
-* shopping cart
-* checkout 
+
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/bookstore%20classdiagram.png)
 
    ### Interactions
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Sequence%20diagram2.drawio.png)
