@@ -20,7 +20,6 @@
 ***
 4. [Data Design](#Data-Design)
    * [Database Schema](#Database-Schema)
-   * [Data Flow Diagrams](#Data-Flow-Diagrams)
 
 ***
 5. [User Interface Design](#User-Interface-Design)
