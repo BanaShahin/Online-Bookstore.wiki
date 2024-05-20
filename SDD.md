@@ -146,6 +146,7 @@
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133757.png)
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133818%20(1).png)
+![Screenshot 2024-05-20 133803](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/4e850c00-79ac-4a49-98f2-02dc9806c70b)
 
 ***
 # Dependencies
