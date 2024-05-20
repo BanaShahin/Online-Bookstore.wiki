@@ -140,8 +140,7 @@
    
    ### UI Components
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133720.png)
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133734%20(1).png)
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133743.png)
+![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133734%20(1).png) ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133743.png)
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133750.png)
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Screenshot%202024-05-20%20133757.png)
