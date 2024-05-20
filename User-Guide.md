@@ -70,11 +70,14 @@
 online book store is designed to provide a seamless and enjoyable experience for users to browse, purchase, and manage their book collections online. It offers a wide range of features, including book search, user reviews, purchase options, and personalized recommendations.
 
 * ## Purpose
-
+This user guide aims to help you understand how to use the Online Book Store efficiently and effectively. It provides step-by-step instructions, descriptions of the interface, and explanations of the various features available. Whether you are a new user or need a refresher, this guide will assist you in navigating and utilizing the software to its fullest potential.
 
 * ## Target
+This guide is intended for all users of the Online Book Store , new user. No prior knowledge is required to use this online book store.
+
 
 # User Interface Overview
+### Description of the main interface elements
 
 
 # Features and Functionality
