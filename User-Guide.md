@@ -91,7 +91,13 @@ online book store features help you to find big collection of books.
 * search for books: search for a large collection of books.
 * add books to cart and checkout: add books to cart to buy it or to save it.
 * remove books from cart: remove unwanted books from the cart.
-# how to use the application
+# how to sign up?
+![Screenshot 2024-05-20 133720](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/6ba50a14-4a2e-48db-9d47-4b12c930363a) ![Screenshot 2024-05-20 133734](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/c582cd1d-293a-43e8-b380-6247596d0f29)
+
+1-open app.
+2-click on sign up with google or manual email.
+3-enter your required information.
+4- press sign up
 
 
 # Data Input and Output
