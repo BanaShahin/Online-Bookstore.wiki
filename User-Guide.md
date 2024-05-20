@@ -106,29 +106,29 @@
 
 * ## Suggestions for efficient use of the software.
 
-**Tip:** use the search filters to narrow down book categories
+    **Tip:** use the search filters to narrow down book categories
 
-**Tip:** Regularly check for new arrivals and discounts
+    **Tip:** Regularly check for new arrivals and discounts
 
 * ## Best practices to enhance user experience.
 
-* Keep your profile information updated for a smoother checkout process.
+    * Keep your profile information updated for a smoother checkout process.
 
-* Use recommendation engine to discover new books
+    * Use recommendation engine to discover new books
 
 # User Permissions and Security
 
 * ## Information on user roles and permissions.
 
-  Customer: can browse, search, purchase books, and manage personal account and library.
+    Customer: can browse, search, purchase books, and manage personal account and library.
 
-  Admin: Manages book inventory, user accounts, and orders.
+    Admin: Manages book inventory, user accounts, and orders.
 
 * ## Guidance on security features and settings.
 
- * Ensure your password is strong and unique.
+   * Ensure your password is strong and unique.
 
- *  Enable two factor authentication for added security.
+   *  Enable two factor authentication for added security.
 
 
 # Support and Contact Information
@@ -136,12 +136,12 @@
 
 # Glossary
 
-**API:** Application Programming Interface.
+  **API:** Application Programming Interface.
 
-**E-book:** Electronic Book.
+  **E-book:** Electronic Book.
 
-**Cart:** A feature to hold selected items before purchase.
+  **Cart:** A feature to hold selected items before purchase.
 
-**Checkout:** The process of finalizing a purchase.
+  **Checkout:** The process of finalizing a purchase.
 
-**Authentication:** The process of verifying a user's identity.
+  **Authentication:** The process of verifying a user's identity.
