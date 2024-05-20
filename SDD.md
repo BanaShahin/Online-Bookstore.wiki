@@ -55,6 +55,46 @@
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Sequence%20diagram2.drawio.png)
       
+## Participants:
+
+   * Customer: The actor who interacts with the system.
+
+   * BookStore: The main component that manages the bookstore's operations.
+
+   * Cart: The component responsible for handling the shopping cart.
+
+   * Payment: The component responsible for processing payments.
+
+   * CustomerLibrary: The component that stores the customer's purchased books.
+
+## Scenario Steps:
+1. Login:
+
+    * The Customer log into the BookStore system.
+
+1. Check Products:
+
+    * The Customer checks the available products in the BookStore.
+
+1. Add to Cart:
+
+    * The Customer adds products to their Cart. This action is likely repeated for multiple products (represented by the loop in the diagram).
+
+1. Checkout:
+
+    * After adding the desired products to the cart, the Customer proceeds to checkOut.
+
+1. Send Payment Information:
+
+    * The BookStore sends payment information to the Payment component to process the payment.
+
+1. Process Payment:
+
+    * The Payment component processes the payment. Upon successful payment processing, it sends a paymentConfirmation back to the BookStore.
+
+1. Store Book:
+
+    * Once the payment is confirmed, the BookStore stores the purchased book in the CustomerLibrary.
 
 ***
 # Design Patterns and Principles
