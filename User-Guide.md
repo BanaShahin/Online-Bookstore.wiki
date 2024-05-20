@@ -135,6 +135,17 @@ online book store is designed to provide a seamless and enjoyable experience for
 
 # Support and Contact Information
 
+ ## Contact Details for Customer Support:
+
+      Email: support@onlinebookstore.com
+      
+      Phone: 1-800-BOOKS
+
+## Links to Online Resources:
+
+     Website: [www.onlinebookstore.com/support](http://www.onlinebookstore.com/support)
+     
+     Community Forum: [www.onlinebookstore.com/forum](http://www.onlinebookstore.com/forum)
 
 # Glossary
 
