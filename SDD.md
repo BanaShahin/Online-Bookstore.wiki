@@ -97,27 +97,7 @@
 # Data Design
    ### Database Schema
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/Data%20model.drawio.png)
-   ### Data Flow Diagrams
-![](https://github.com/BanaShahin/Online-Bookstore/blob/main/UntitledDataflow%20Figma.png)
-DFD Description 
-<ol>
-<li>Customer initiates a book search through the Search Books process.
-<ul> <li>The Search Books process queries the Book Catalog data store to retrieve relevant book details.</li>  <li>search results are provided back to the Customer.</li> </ul>
-</li>
-<li>Customer selects books and adds them to the cart via the Add to Cart process.
-<ul> <li>The Add to Cart process updates the Cart data store with the selected items.</li> </ul>
-</li>
-<li>
-<ul> <li>The Checkout process retrieves items from the Cart data store.</li><li>It then creates an order entry in the Orders data store.</li> </ul>
-</li>
-<li>Customer makes a payment using the Make Payment process.
-<ul> <li>The Make Payment process sends payment information to the Payment Info data store.</li> <li>The Payment Info data store forwards this information to the Payment Gateway.</li> </ul>
-</li>
-<li>Payment Gateway processes the payment and sends a confirmation back to the Payment Info data store.
-<ul> <li>The Payment Info data store updates the payment status and confirms the transaction.</li> <li>Upon successful payment, the Customer Library data store is updated with the new books purchased by the Customer.</li> </ul>
-</li>
- </ol>
-
+ 
 ***
 # User Interface Design
    ### Wireframes
