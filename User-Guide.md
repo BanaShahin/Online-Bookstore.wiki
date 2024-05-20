@@ -80,7 +80,8 @@ This guide is intended for all users of the Online Book Store , new user. No pri
 ### Description of the main interface elements
 ![Screenshot 2024-05-20 133750](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/2822bcb3-0345-48c9-ad01-498655d4e335) ![Screenshot 2024-05-20 133757](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/3bbdcc86-d2ec-4c33-b66d-4350c3aa2e52) ![Screenshot 2024-05-20 133803](https://github.com/BanaShahin/Online-Bookstore/assets/94257874/62c158e8-0040-4265-bb89-1eff00a86a91)
 
-
+* Menus: using the menu located at the top of the screen. You can move between different sections such as Cart page and use the search bar.
+* Buttons and Icons: many buttons and icons are available throughout the online booking store application to perform specific actions such as checking out, removing selected books from the cart , and choosing book categories
 
 
 # Features and Functionality
