@@ -125,7 +125,7 @@ online book store features help you to find big collection of books.
 1. click on the top right icon of the cart.
 1. click on the checkout button
 # Data Input and Output
-
+* Data Input: Input your email and password in the login page / input the name and email and password in the signup page
 
 # Troubleshooting and FAQs
   * ## Issues and Solutions
