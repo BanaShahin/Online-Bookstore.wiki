@@ -65,13 +65,12 @@
 
 ***
 # Introduction
- * ## Overview
+* ## Overview
+
+* ## Purpose
 
 
- * ## Purpose
-
-
- * ## Target
+* ## Target
 
 # User Interface Overview
 
@@ -83,7 +82,7 @@
 
 
 # Troubleshooting and FAQs
-  ## Issues and Solutions
+  * ## Issues and Solutions
 
 * **Issues:** Unable to login.
 
@@ -93,24 +92,25 @@
 
     * **Solution:** Refresh the page and try again.
 
- * ## Frequently asked questions
-* **Question:** how do I reset my password?
+* ## Frequently asked questions
+
+  * **Question:** how do I reset my password?
 
     * **Answer:** Click on "forgot Password" on the login page and follow the instructions.
 
-* **Question:** 
+  * **Question:** 
 
     * **Answer:** 
 
 # Tips and Best Practices
 
- * ## Suggestions for efficient use of the software.
+* ## Suggestions for efficient use of the software.
 
 **Tip:** use the search filters to narrow down book categories
 
 **Tip:** Regularly check for new arrivals and discounts
 
- * ## Best practices to enhance user experience.
+* ## Best practices to enhance user experience.
 
 * Keep your profile information updated for a smoother checkout process.
 
@@ -118,17 +118,17 @@
 
 # User Permissions and Security
 
- * ## Information on user roles and permissions.
+* ## Information on user roles and permissions.
 
-Customer: can browse, search, purchase books, and manage personal account and library.
+  Customer: can browse, search, purchase books, and manage personal account and library.
 
-Admin: Manages book inventory, user accounts, and orders.
+  Admin: Manages book inventory, user accounts, and orders.
 
- * ## Guidance on security features and settings.
+* ## Guidance on security features and settings.
 
-* Ensure your password is strong and unique.
+ * Ensure your password is strong and unique.
 
-*  Enable two factor authentication for added security.
+ *  Enable two factor authentication for added security.
 
 
 # Support and Contact Information
