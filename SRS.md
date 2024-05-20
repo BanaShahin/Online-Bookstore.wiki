@@ -25,7 +25,7 @@ keep in mind that the store needs to be compelling shows most of the books espec
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/contextdiagram.png)
 
 
- ## * description
+
 # useCase Diagram
 
 ![](https://github.com/BanaShahin/Online-Bookstore/blob/main/usecase%20diagram(bookstore).png)
