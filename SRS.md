@@ -35,8 +35,8 @@ keep in mind that the store needs to be compelling shows most of the books espec
 |Use Case Specification: Place Order|
 | ------------- |
 |Use Case ID:4|
-|Description: 
-This use case describes the process a customer follows to place an order for selected books in the online bookstore.|
+|Description:  
+ This use case describes the process a customer follows to place an order for selected books in the online bookstore.|
 |Actor(s):<ul><li>Customer</li></ul>|
 |Preconditions:
 The customer must be logged into the system.
