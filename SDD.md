@@ -67,30 +67,30 @@
    ### Design Patterns 
 *  Observer
 
+    *  when an order is placed, observers can be notified to update inventory, send confirmation emails, or trigger other related processes.
+
 *  MVC
 
-*  Microservices Architecture
-
-*  Repository Pattern
+    * This pattern is particularly useful for online applications as it promotes separation of concerns, making the system more modular and easier to 
+ maintain.
+    
 
 
   ### Principles
 
 *  Modularity
 
-*  Single Responsibility Principle
+    * Implement microservices for different functionalities like user management, book catalog, cart, orders, and payments. This allows independent development, testing, deployment, and scaling.
 
-*  Scalability
-
-*  Reusability
 
 *  Security
 
+   * Implement authentication and authorization mechanisms, use secure communication protocols (HTTPS), and ensure proper validation and sanitization of inputs. The Payment Service should adhere to PCI DSS standards.
+
 *  Performance Efficiency
 
-*  User-Centered Design
+   * Optimize database queries, use caching mechanisms for frequently accessed data like the Book Catalog
 
-*  Maintainability
 
 ***
 # Data Design
