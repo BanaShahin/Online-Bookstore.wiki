@@ -67,6 +67,7 @@
 ***
 # Introduction
 * ## Overview
+online book store is designed to provide a seamless and enjoyable experience for users to browse, purchase, and manage their book collections online. It offers a wide range of features, including book search, user reviews, purchase options, and personalized recommendations.
 
 * ## Purpose
 
