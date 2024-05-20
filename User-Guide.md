@@ -95,17 +95,17 @@ online book store features help you to find big collection of books.
 
 * ## Frequently asked questions
 
-   * **Question:** how do I reset my password?
+    * **Question:** how do I reset my password?
 
-    * **Answer:** Click on "forgot Password" on the login page and follow the instructions.
+         * **Answer:** Click on "forgot Password" on the login page and follow the instructions.
 
-  * **Question:** Can I read e-books on different devices?
+    * **Question:** Can I read e-books on different devices?
 
-    * **Answer:** Yes, you can download the e-book to multiple devices.
+         * **Answer:** Yes, you can download the e-book to multiple devices.
 
-* **Question:** What payment methods are accepted?
+    * **Question:** What payment methods are accepted?
 
-    * **Answer:** major credit and debit cards, PayPal, and sometimes other methods like gift cards or store credit.
+         * **Answer:** major credit and debit cards, PayPal, and sometimes other methods like gift cards or store credit.
 
 
 # Tips and Best Practices
