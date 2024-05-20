@@ -85,7 +85,11 @@ This guide is intended for all users of the Online Book Store , new user. No pri
 
 
 # Features and Functionality
-
+online book store features help you to find big collection of books.
+* choose between book categories: choose your favorite categories of books. 
+* search for books: search for a large collection of books.
+* add books to cart and checkout: add books to cart to buy it or to save it.
+* remove books from cart: remove unwanted books from the cart.
 
 # Data Input and Output
 
